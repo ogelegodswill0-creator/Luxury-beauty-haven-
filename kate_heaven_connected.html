@@ -1,0 +1,1039 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KATE HEAVEN | Beauty Studio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600;6..96,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --pink: #e879a9;
+  --deep: #b83e78;
+  --light: #fff1f6;
+  --white: #fff;
+  --dark: #38232f;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffafd;
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 15px 7%;
+  background: rgba(255,255,255,.88);
+  backdrop-filter: blur(15px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 20px #e879a911;
+}
+
+.logo {
+  font-family: 'Bodoni Moda', serif;
+  color: var(--deep);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  line-height: 1;
+}
+
+.logo span {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 9px;
+  letter-spacing: 7px;
+  text-align: center;
+  margin-top: 6px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  font-size: 12px;
+  font-weight: 500;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--pink);
+}
+
+.book-btn {
+  background: linear-gradient(135deg,#ef9cbd,#bd4d83);
+  color: white !important;
+  padding: 12px 20px;
+  border-radius: 30px;
+  box-shadow: 0 5px 15px #d85d9633;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 150px 8% 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: radial-gradient(circle at 80% 20%,#ffe1ed,transparent 40%),
+              linear-gradient(120deg,#fffafd,#fff0f6);
+}
+
+.hero-content {
+  max-width: 530px;
+  animation: slideUp 1s ease;
+}
+
+.small-title {
+  color: var(--deep);
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-family: 'Bodoni Moda',serif;
+  font-size: clamp(55px,8vw,90px);
+  line-height: 1.05;
+  color: #b83e78;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  font-style: italic;
+  color: #e88bb1;
+}
+
+.hero p {
+  font-size: 14px;
+  line-height: 2;
+  color: #806875;
+  max-width: 420px;
+  margin-bottom: 30px;
+}
+
+.primary-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: linear-gradient(135deg,#f09abd,#bd4d83);
+  color: white;
+  padding: 15px 28px;
+  border-radius: 35px;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 8px 25px #c94f8733;
+  transition: .3s;
+}
+
+.primary-btn:hover {
+  transform: translateY(-5px);
+}
+
+.hero-image {
+  width: 43%;
+  min-width: 280px;
+  height: 520px;
+  border-radius: 48% 48% 15px 15px;
+  object-fit: cover;
+  box-shadow: 15px 20px 50px #bc598333;
+  border: 9px solid white;
+  animation: float 5s ease-in-out infinite;
+}
+
+section {
+  padding: 90px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-family: 'Bodoni Moda',serif;
+  font-size: 42px;
+  color: var(--deep);
+  margin: 10px 0;
+}
+
+.section-title p {
+  font-size: 12px;
+  color: #967c8a;
+}
+
+.about {
+  background: white;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 700px;
+  margin: auto;
+  font-size: 14px;
+  line-height: 2.1;
+  color: #806875;
+}
+
+.services {
+  background: #fff4f8;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 10px 35px #d85d9610;
+  transition: .4s;
+  border: 1px solid #fce0ec;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px #d85d9625;
+}
+
+.service-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  font-family: 'Bodoni Moda',serif;
+  color: var(--deep);
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 12px;
+  color: #967c8a;
+  line-height: 1.8;
+}
+
+.gallery {
+  background: white;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: .4s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+.booking {
+  background: linear-gradient(135deg,#fff0f6,#ffe0ec);
+}
+
+.booking-box {
+  max-width: 650px;
+  margin: auto;
+  padding: 35px;
+  border-radius: 25px;
+  background: rgba(255,255,255,.8);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 50px #b83e7815;
+}
+
+.booking-box input,
+.booking-box select,
+.booking-box textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #f1ccdc;
+  background: #fffafd;
+  border-radius: 12px;
+  margin: 9px 0 16px;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.booking-box input:focus,
+.booking-box select:focus,
+.booking-box textarea:focus {
+  border-color: var(--pink);
+}
+
+.booking-box label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #9c4771;
+}
+
+.booking-box button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg,#ee9abd,#b83e78);
+  color: white;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.booking-box button:hover {
+  transform: translateY(-3px);
+}
+
+.contact {
+  text-align: center;
+  background: white;
+}
+
+.contact p {
+  color: #967c8a;
+  font-size: 13px;
+  line-height: 2;
+  margin: 15px 0;
+}
+
+footer {
+  background: #b83e78;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+footer h2 {
+  font-family: 'Bodoni Moda',serif;
+  font-size: 27px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(35px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:768px) {
+  header { padding: 13px 5%; }
+  html { scroll-padding-top: 82px; }
+  .hero { min-height: auto; }
+  .booking-box { width: 100%; }
+  .service-card button { width: auto; padding: 11px 16px; }
+
+  .logo { font-size: 20px; }
+  nav { gap: 10px; }
+  nav a { font-size: 10px; }
+  nav a:not(.book-btn) { display: none; }
+  .book-btn { padding: 10px 15px; }
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 140px;
+  }
+  .hero-content { margin: auto; }
+  .hero p { margin-left: auto; margin-right: auto; }
+  .hero-image {
+    width: 100%;
+    max-width: 380px;
+    height: 400px;
+  }
+  .service-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: repeat(2,1fr); }
+  .gallery-grid img { height: 200px; }
+  section { padding: 70px 6%; }
+  .booking-box { padding: 22px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    KATE
+    <span>HEAVEN</span>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#booking" class="book-btn">Book Now ♡</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+    <div class="small-title">WELCOME TO KATE HEAVEN</div>
+
+    <h1>
+      Beauty is<br>
+      your <span>heaven.</span>
+    </h1>
+
+    <p>
+      Discover the beauty within you. Experience
+      professional makeup artistry, flawless glam
+      and unforgettable beauty moments.
+    </p>
+
+    <a href="#booking" class="primary-btn">
+      BOOK YOUR GLAM ✨
+    </a>
+  </div>
+
+  <img class="hero-image"
+  src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900"
+  alt="Beauty makeup portrait">
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+  <div class="section-title">
+    <div class="small-title">OUR STORY</div>
+    <h2>Welcome to our world</h2>
+    <p>Where beauty meets elegance.</p>
+  </div>
+
+  <div class="about-content">
+    At Kate Heaven, beauty is more than makeup.
+    It is confidence, creativity and self-expression.
+
+    Our mission is to make every woman feel beautiful,
+    confident and special through exceptional makeup
+    artistry and personalised beauty experiences.
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+  <div class="section-title">
+    <div class="small-title">WHAT WE OFFER</div>
+    <h2>Our Beauty Services</h2>
+    <p>A perfect look for every special moment.</p>
+  </div>
+
+  <div class="service-grid">
+
+    <div class="service-card">
+      <div class="service-icon">💄</div>
+      <h3>Soft Glam</h3>
+      <p>Beautiful, natural-looking makeup
+      that enhances your features.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">✨</div>
+      <h3>Bridal Glam</h3>
+      <p>Elegant bridal makeup for your
+      unforgettable wedding day.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">💗</div>
+      <h3>Full Glam</h3>
+      <p>Bold, flawless makeup for parties,
+      celebrations and special events.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🌸</div>
+      <h3>Birthday Glam</h3>
+      <p>Look stunning and feel confident
+      on your special day.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">👑</div>
+      <h3>Photoshoot Glam</h3>
+      <p>Professional makeup looks for
+      your photoshoots and campaigns.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🦋</div>
+      <h3>Custom Glam</h3>
+      <p>A personalised beauty experience
+      designed just for you.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+  <div class="section-title">
+    <div class="small-title">BEAUTY IN EVERY DETAIL</div>
+    <h2>Our Glam Gallery</h2>
+    <p>Every face tells a beautiful story.</p>
+  </div>
+
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600" alt="Beauty portrait">
+    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600" alt="Beauty look">
+    <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=600" alt="Makeup inspiration">
+    <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=600" alt="Beauty style">
+    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600" alt="Glam portrait">
+    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600" alt="Makeup inspiration">
+  </div>
+</section>
+
+<!-- BOOKING -->
+
+<section class="booking" id="booking">
+  <div class="section-title">
+    <div class="small-title">YOUR BEAUTY MOMENT</div>
+    <h2>Book an Appointment</h2>
+    <p>Let's create your perfect look.</p>
+  </div>
+
+  <div class="booking-box">
+
+    <form id="bookingForm">
+
+      <label>Full Name</label>
+      <input type="text" id="name"
+      placeholder="Enter your full name" required>
+
+      <label>Phone Number</label>
+      <input type="tel" id="phone"
+      placeholder="Your phone number" required>
+
+      <label>Select Makeup Service</label>
+      <select id="service" required>
+        <option value="">Choose a service</option>
+        <option>Soft Glam</option>
+        <option>Bridal Glam</option>
+        <option>Full Glam</option>
+        <option>Birthday Glam</option>
+        <option>Photoshoot Glam</option>
+        <option>Custom Glam</option>
+      </select>
+
+      <label>Appointment Date</label>
+      <input type="date" id="date" required>
+
+      <label>Preferred Time</label>
+      <input type="time" id="time" required>
+
+      <label>Additional Details</label>
+      <textarea id="message" rows="4"
+      placeholder="Tell us more about your desired look..."></textarea>
+
+      <button type="submit">
+        SEND BOOKING REQUEST 💗
+      </button>
+
+    </form>
+    <p id="bookingNotice" role="status" style="margin-top:12px;text-align:center"></p>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+  <div class="section-title">
+    <div class="small-title">LET'S CONNECT</div>
+    <h2>We'd love to hear from you</h2>
+  </div>
+
+  <p>
+    Have questions or need help choosing your glam?
+    <br>Contact Kate Heaven today.
+  </p>
+
+  <a href="#booking" class="primary-btn">
+    MAKE AN APPOINTMENT
+  </a>
+</section>
+
+
+<section class="reviews" id="reviews" style="background:#fffafd;text-align:center">
+  <div class="section-title"><div class="small-title">KIND WORDS</div><h2>Client Love</h2><p>Real experiences from our beauty community.</p></div>
+  <div id="reviewsList" class="service-grid" style="max-width:900px;margin:auto"><p>Loading approved reviews...</p></div>
+  <div class="booking-box" style="margin:35px auto 0;text-align:left">
+    <h3 style="font-family:'Bodoni Moda',serif;color:#b83e78;font-size:25px;margin-bottom:15px">Share your experience</h3>
+    <form id="reviewForm"><label>Your name</label><input id="reviewName" required maxlength="80" placeholder="Your name"><label>Rating</label><select id="reviewRating" required><option value="5">★★★★★ - Excellent</option><option value="4">★★★★ - Very good</option><option value="3">★★★ - Good</option><option value="2">★★ - Fair</option><option value="1">★ - Needs improvement</option></select><label>Your review</label><textarea id="reviewText" required maxlength="1000" rows="4" placeholder="Tell us about your experience..."></textarea><button type="submit">SUBMIT REVIEW ♡</button><p id="reviewNotice" role="status" style="margin-top:12px"></p></form>
+  </div>
+</section>
+<section id="admin" style="background:#fff4f8">
+ <div class="section-title"><div class="small-title">PRIVATE AREA</div><h2>Studio Admin</h2><p>Sign in to manage appointments and customer feedback.</p></div>
+ <div class="booking-box">
+  <form id="adminLogin"><label>Admin email</label><input type="email" id="adminEmail" autocomplete="username" required placeholder="Your admin email"><label>Password</label><input type="password" id="adminPassword" autocomplete="current-password" required placeholder="Your password"><button type="submit">SIGN IN TO DASHBOARD</button><p id="loginNotice" role="status" aria-live="polite" style="margin-top:12px"></p></form>
+  <div id="adminPanel" hidden><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h3 style="font-family:'Bodoni Moda',serif;color:#b83e78">Appointment requests</h3><button type="button" id="adminLogout" style="width:auto;padding:10px 18px">Sign out</button></div><p id="adminNotice" role="status"></p><div id="bookingList" style="margin-top:20px">Loading...</div><h3 style="font-family:'Bodoni Moda',serif;color:#b83e78;margin:30px 0 12px">Review moderation</h3><div id="adminReviews"></div></div>
+ </div>
+</section>
+
+<footer>
+  <h2>KATE HEAVEN</h2>
+  <p>Beauty begins with confidence. ♡</p>
+  <p>© 2026 Kate Heaven. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+// Kate Heaven website application
+// Use only the Supabase project URL and publishable/anon key here.
+// NEVER place a Supabase secret or service_role key in a public website.
+const SUPABASE_URL = "https://ihgvjrvdkrvqwiqyxmhm.supabase.co";
+const SUPABASE_KEY = "sb_publishable_bcrXvj8ErVlYG_vdkc56fw_9l5z_SBZ";
+const WHATSAPP_NUMBER = "2349048185453";
+
+/** @param {string} id */
+const $ = (id) => document.getElementById(id);
+const configured =
+  typeof window.supabase !== "undefined" &&
+  SUPABASE_URL.startsWith("https://") &&
+  SUPABASE_KEY.length > 20 &&
+  !SUPABASE_URL.includes("PASTE_") &&
+  !SUPABASE_KEY.includes("PASTE_");
+
+const db = configured
+  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY)
+  : null;
+
+/**
+ * @param {string} id
+ * @param {string} message
+ * @param {boolean} [isError]
+ */
+function notice(id, message, isError = false) {
+  const element = $(id);
+  if (!element) return;
+  element.textContent = message;
+  element.style.color = isError ? "#b4235a" : "#6d8b54";
+}
+
+/** @param {unknown} value */
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, (character) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  })[character]);
+}
+
+function localDateString(date = new Date()) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+const dateInput = $("date");
+if (dateInput) dateInput.min = localDateString();
+
+/**
+ * @param {HTMLButtonElement | null} button
+ * @param {boolean} busy
+ * @param {string} busyText
+ * @param {string} normalText
+ */
+function setButtonBusy(button, busy, busyText, normalText) {
+  if (!button) return;
+  button.disabled = busy;
+  button.textContent = busy ? busyText : normalText;
+}
+
+// BOOKING FORM
+$("bookingForm")?.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  if (!db) {
+    notice("bookingNotice", "The booking system is temporarily unavailable. Please contact the studio on WhatsApp.", true);
+    return;
+  }
+
+  const booking = {
+    customer_name: $("name").value.trim(),
+    phone: $("phone").value.trim(),
+    service: $("service").value,
+    appointment_date: $("date").value,
+    appointment_time: $("time").value,
+    customer_message: $("message").value.trim(),
+    status: "pending"
+  };
+
+  if (!booking.customer_name || !booking.phone || !booking.service ||
+      !booking.appointment_date || !booking.appointment_time) {
+    notice("bookingNotice", "Please complete all required fields.", true);
+    return;
+  }
+
+  if (booking.appointment_date < localDateString()) {
+    notice("bookingNotice", "Please choose today or a future date.", true);
+    return;
+  }
+
+  const button = event.submitter || $("bookingForm").querySelector('button[type="submit"]');
+  setButtonBusy(button, true, "SENDING REQUEST...", "SEND BOOKING REQUEST 💗");
+
+  try {
+    const { error } = await db.from("bookings").insert([booking]);
+    if (error) throw error;
+
+    notice("bookingNotice", "Your booking request has been saved! Opening WhatsApp...");
+    const whatsappMessage =
+      `Hello Kate Heaven! 💗\nI submitted a booking request.\n` +
+      `Name: ${booking.customer_name}\nPhone: ${booking.phone}\n` +
+      `Service: ${booking.service}\nDate: ${booking.appointment_date}\n` +
+      `Time: ${booking.appointment_time}\nDetails: ${booking.customer_message}\n` +
+      `Please confirm my appointment. Thank you!`;
+
+    const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`;
+    const whatsappWindow = window.open(whatsappURL, "_blank", "noopener,noreferrer");
+    if (!whatsappWindow) {
+      notice("bookingNotice", "Booking saved successfully. Please contact the studio on WhatsApp to confirm your appointment.");
+    }
+    $("bookingForm").reset();
+    if (dateInput) dateInput.min = localDateString();
+  } catch (error) {
+    console.error("Booking submission failed:", error);
+    notice("bookingNotice", error.message || "We could not save your booking. Please try again.", true);
+  } finally {
+    setButtonBusy(button, false, "", "SEND BOOKING REQUEST 💗");
+  }
+});
+
+// CUSTOMER REVIEWS
+async function loadReviews() {
+  const list = $("reviewsList");
+  if (!list) return;
+
+  if (!db) {
+    list.textContent = "Customer reviews will appear here once the database is connected.";
+    return;
+  }
+
+  list.textContent = "Loading approved reviews...";
+  try {
+    const { data, error } = await db
+      .from("reviews")
+      .select("customer_name,rating,review_text,created_at")
+      .eq("approved", true)
+      .order("created_at", { ascending: false })
+      .limit(6);
+
+    if (error) throw error;
+
+    list.innerHTML = data?.length
+      ? data.map(/** @param {Record<string, any>} review */ (review) => {
+          const rating = Math.max(0, Math.min(5, Number(review.rating) || 0));
+          return `<article class="service-card">
+            <div style="color:#d45b91;font-size:20px" aria-label="${rating} out of 5 stars">
+              ${"★".repeat(rating)}${"☆".repeat(5 - rating)}
+            </div>
+            <p style="margin:12px 0">“${escapeHTML(review.review_text)}”</p>
+            <h3>${escapeHTML(review.customer_name)}</h3>
+          </article>`;
+        }).join("")
+      : "<p>Be the first to share your experience.</p>";
+  } catch (error) {
+    console.error("Review loading failed:", error);
+    list.textContent = "Reviews are temporarily unavailable. Please try again later.";
+  }
+}
+
+$("reviewForm")?.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  if (!db) {
+    notice("reviewNotice", "The review system is temporarily unavailable.", true);
+    return;
+  }
+
+  const review = {
+    customer_name: $("reviewName").value.trim(),
+    rating: Number($("reviewRating").value),
+    review_text: $("reviewText").value.trim(),
+    approved: false
+  };
+
+  if (!review.customer_name || !review.review_text ||
+      !Number.isInteger(review.rating) || review.rating < 1 || review.rating > 5) {
+    notice("reviewNotice", "Please enter your name, a valid rating and your review.", true);
+    return;
+  }
+
+  const button = event.submitter || $("reviewForm").querySelector('button[type="submit"]');
+  setButtonBusy(button, true, "SUBMITTING...", "SUBMIT REVIEW ♡");
+
+  try {
+    const { error } = await db.from("reviews").insert([review]);
+    if (error) throw error;
+    $("reviewForm").reset();
+    notice("reviewNotice", "Thank you! Your review has been submitted for approval.");
+  } catch (error) {
+    console.error("Review submission failed:", error);
+    notice("reviewNotice", error.message || "Could not submit your review. Please try again.", true);
+  } finally {
+    setButtonBusy(button, false, "", "SUBMIT REVIEW ♡");
+  }
+});
+
+// ADMIN AUTHENTICATION
+$("adminLogin")?.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  if (!db) {
+    notice("loginNotice", "The database is not configured. Please check the Supabase settings.", true);
+    return;
+  }
+
+  const button = event.submitter || $("adminLogin").querySelector('button[type="submit"]');
+  setButtonBusy(button, true, "SIGNING IN...", "SIGN IN TO DASHBOARD");
+  notice("loginNotice", "");
+
+  try {
+    const { error } = await db.auth.signInWithPassword({
+      email: $("adminEmail").value.trim(),
+      password: $("adminPassword").value
+    });
+    if (error) throw error;
+    await showAdmin();
+  } catch (error) {
+    console.error("Admin sign-in failed:", error);
+    notice("loginNotice", error.message || "Sign-in failed. Check your email and password.", true);
+  } finally {
+    setButtonBusy(button, false, "", "SIGN IN TO DASHBOARD");
+  }
+});
+
+$("adminLogout")?.addEventListener("click", async () => {
+  if (!db) return;
+  const { error } = await db.auth.signOut();
+  if (error) {
+    notice("adminNotice", error.message, true);
+    return;
+  }
+  $("adminPanel").hidden = true;
+  $("adminLogin").hidden = false;
+  $("adminLogin").reset();
+  notice("loginNotice", "You have signed out.");
+});
+
+async function showAdmin() {
+  if (!db) return;
+
+  try {
+    const { data: { user }, error: userError } = await db.auth.getUser();
+    if (userError) throw userError;
+    if (!user) return;
+
+    const { data: admin, error: adminError } = await db
+      .from("admin_users")
+      .select("user_id")
+      .eq("user_id", user.id)
+      .maybeSingle();
+
+    if (adminError) throw adminError;
+
+    if (!admin) {
+      notice("loginNotice", "This account is not registered as a studio administrator.", true);
+      await db.auth.signOut();
+      return;
+    }
+
+    $("adminLogin").hidden = true;
+    $("adminPanel").hidden = false;
+    notice("adminNotice", "Welcome to the Kate Heaven dashboard.");
+    await Promise.all([loadBookings(), loadAdminReviews()]);
+  } catch (error) {
+    console.error("Admin dashboard error:", error);
+    notice("loginNotice", error.message || "Could not open the admin dashboard.", true);
+    $("adminPanel").hidden = true;
+    $("adminLogin").hidden = false;
+  }
+}
+
+// APPOINTMENT MANAGEMENT
+async function loadBookings() {
+  const list = $("bookingList");
+  if (!db || !list) return;
+
+  list.textContent = "Loading appointment requests...";
+  try {
+    const { data, error } = await db
+      .from("bookings")
+      .select("*")
+      .order("created_at", { ascending: false })
+      .limit(100);
+
+    if (error) throw error;
+
+    list.innerHTML = data?.length
+      ? data.map(/** @param {Record<string, any>} booking */ (booking) => {
+          const id = escapeHTML(booking.id);
+          const status = String(booking.status || "pending");
+          return `<article class="service-card" style="text-align:left;margin-bottom:12px">
+            <h3>${escapeHTML(booking.customer_name)}</h3>
+            <p>${escapeHTML(booking.phone)} · ${escapeHTML(booking.service)}</p>
+            <p>${escapeHTML(booking.appointment_date)} at ${escapeHTML(booking.appointment_time)}</p>
+            <p>${escapeHTML(booking.customer_message || "No additional details")}</p>
+            <p><strong>Status: ${escapeHTML(status)}</strong></p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+              <button type="button" data-booking-id="${id}" data-status="confirmed">Confirm</button>
+              <button type="button" data-booking-id="${id}" data-status="rejected">Reject</button>
+              <button type="button" data-booking-id="${id}" data-status="completed">Complete</button>
+            </div>
+          </article>`;
+        }).join("")
+      : "<p>No appointment requests yet.</p>";
+  } catch (error) {
+    console.error("Booking loading failed:", error);
+    list.textContent = `Could not load bookings: ${error.message}`;
+  }
+}
+
+$("bookingList")?.addEventListener("click", async (event) => {
+  const button = event.target.closest("button[data-booking-id]");
+  if (!button || !db) return;
+
+  const id = button.dataset.bookingId;
+  const status = button.dataset.status;
+  if (!id || !["confirmed", "rejected", "completed"].includes(status)) return;
+
+  button.disabled = true;
+  try {
+    const { error } = await db.from("bookings").update({ status }).eq("id", id);
+    if (error) throw error;
+    notice("adminNotice", `Appointment marked ${status}.`);
+    await loadBookings();
+  } catch (error) {
+    console.error("Booking update failed:", error);
+    notice("adminNotice", error.message || "Could not update this appointment.", true);
+    button.disabled = false;
+  }
+});
+
+// REVIEW MODERATION
+async function loadAdminReviews() {
+  const list = $("adminReviews");
+  if (!db || !list) return;
+
+  list.textContent = "Loading customer reviews...";
+  try {
+    const { data, error } = await db
+      .from("reviews")
+      .select("*")
+      .order("created_at", { ascending: false })
+      .limit(100);
+
+    if (error) throw error;
+
+    list.innerHTML = data?.length
+      ? data.map(/** @param {Record<string, any>} review */ (review) => {
+          const id = escapeHTML(review.id);
+          const approved = review.approved === true;
+          return `<article class="service-card" style="text-align:left;margin-bottom:10px">
+            <strong>${escapeHTML(review.customer_name)} · ${escapeHTML(review.rating)}/5</strong>
+            <p>${escapeHTML(review.review_text)}</p>
+            <p>Approval: ${approved ? "Published" : "Pending"}</p>
+            <button type="button" data-review-id="${id}" data-approved="${approved ? "false" : "true"}">
+              ${approved ? "Unpublish" : "Approve"}
+            </button>
+          </article>`;
+        }).join("")
+      : "<p>No customer reviews yet.</p>";
+  } catch (error) {
+    console.error("Admin review loading failed:", error);
+    list.textContent = `Could not load reviews: ${error.message}`;
+  }
+}
+
+$("adminReviews")?.addEventListener("click", async (event) => {
+  const button = event.target.closest("button[data-review-id]");
+  if (!button || !db) return;
+
+  const id = button.dataset.reviewId;
+  const approved = button.dataset.approved === "true";
+  if (!id) return;
+
+  button.disabled = true;
+  try {
+    const { error } = await db.from("reviews").update({ approved }).eq("id", id);
+    if (error) throw error;
+    notice("adminNotice", approved ? "Review approved and published." : "Review unpublished.");
+    await Promise.all([loadAdminReviews(), loadReviews()]);
+  } catch (error) {
+    console.error("Review moderation failed:", error);
+    notice("adminNotice", error.message || "Could not update this review.", true);
+    button.disabled = false;
+  }
+});
+
+// Restore an existing administrator session when the page is reopened.
+if (db) {
+  loadReviews();
+  db.auth.getSession().then(({ data, error }) => {
+    if (error) {
+      console.error("Session check failed:", error);
+      return;
+    }
+    if (data?.session) showAdmin();
+  });
+} else {
+  const reviewsList = $("reviewsList");
+  if (reviewsList) reviewsList.textContent = "Customer reviews will appear here once the database is configured.";
+  console.warn("Supabase is not available. Check the CDN connection and project credentials.");
+}
+
+</script>
+</body>
+</html>
+
